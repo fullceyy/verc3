@@ -1,0 +1,15 @@
+if(POLICY CMP0135)
+    cmake_policy(SET CMP0135 NEW)
+endif()
+
+include(FetchContent)
+set(FETCHCONTENT_QUIET ON)
+set(FETCHCONTENT_UPDATES_DISCONNECTED ON)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+
+add_subdirectory(GLAD)
+add_subdirectory(GLFW)
+add_subdirectory(GLM)
+add_subdirectory(ASSIMP)
+add_subdirectory(IMGUI)
+add_subdirectory(STB)
